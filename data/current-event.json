@@ -1,13 +1,13 @@
 {
   "status": "ok",
   "sourceUrl": "https://live.sfrautox.com/#N",
-  "updatedAt": "2026-12-24T18:08:12.824Z",
+  "updatedAt": "2026-12-24T22:48:36.793Z",
   "event": {
     "title": "2026 AAS #18 Live Results",
     "date": "2026-11-15",
     "participants": 62,
     "sourceUrl": "https://live.sfrautox.com/#N",
-    "updatedAt": "2026-12-24T18:08:12.824Z",
+    "updatedAt": "2026-12-24T22:48:36.793Z",
     "status": "ok"
   },
   "meta": {
@@ -15,7 +15,7 @@
     "date": "2026-11-15",
     "participants": 62,
     "sourceUrl": "https://live.sfrautox.com/#N",
-    "updatedAt": "2026-12-24T18:08:12.824Z",
+    "updatedAt": "2026-12-24T22:48:36.793Z",
     "status": "ok"
   },
   "title": "2026 AAS #18 Live Results",
@@ -4152,6 +4152,6 @@
   },
   "rawCaptureDiagnostics": {
     "sourceTextLength": 10510,
-    "generatedAt": "2026-12-24T18:08:12.831Z"
+    "generatedAt": "2026-12-24T22:48:36.808Z"
   }
 }
